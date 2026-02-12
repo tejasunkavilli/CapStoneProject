@@ -1,0 +1,16 @@
+pages\LoginPage.class
+pages\PIMPage.class
+stepdefinition\Forgotpasswordsteps.class
+runners\TestRunner.class
+Base\BaseClass.class
+pages\ForgotPasswordPage.class
+pages\MyInfoPage.class
+stepdefinition\Logoutsteps.class
+stepdefinition\Myinfosteps.class
+stepdefinition\Hooks.class
+utils\Waitutils.class
+stepdefinition\PIMsteps.class
+pages\LogoutPage.class
+stepdefinition\Loginsteps.class
+pages\AdminPage.class
+stepdefinition\Adminsteps.class
